@@ -1,0 +1,36 @@
+{
+  "updated": "2026-12-26",
+  "source": "https://luroa.ai/pricing.md",
+  "billingModel": "Dynamic Speed Adjustment (Fair Use) — unlimited image and video renders with zero credit counters",
+  "engines": {
+    "image": [
+      { "name": "GPT Image 2.6", "resolutions": ["1K", "2K", "4K"], "mode": "text-to-image" },
+      { "name": "GPT Image 2.5", "maxReferenceImages": 4, "mode": "image-to-image / multi-photo editing" }
+    ],
+    "video": [
+      {
+        "name": "MiniMax H3",
+        "resolutions": ["480p", "768p"],
+        "durationSeconds": [4, 15],
+        "aspectRatios": 8,
+        "maxReferenceImages": 9,
+        "nativeAudio": true,
+        "continuity": ["First + Last Frame Lock", "Continue from Last Frame"]
+      }
+    ]
+  },
+  "plans": [
+    { "id": "starter", "name": "Starter", "monthlyUsd": 19.9, "yearlyPerMonthUsd": 15.9, "speedMultiplier": 1.0, "activeJobs": 1, "queuedJobs": 5, "yearlyActiveJobs": 2, "yearlyQueuedJobs": 10 },
+    { "id": "creator", "name": "Creator", "monthlyUsd": 39.0, "yearlyPerMonthUsd": 29.0, "speedMultiplier": 2.5, "activeJobs": 2, "queuedJobs": 20, "yearlyActiveJobs": 4, "yearlyQueuedJobs": 40 },
+    { "id": "pro", "name": "Pro", "monthlyUsd": 79.0, "yearlyPerMonthUsd": 59.0, "speedMultiplier": 5.0, "activeJobs": 4, "queuedJobs": 50, "yearlyActiveJobs": 8, "yearlyQueuedJobs": 100 },
+    { "id": "studio", "name": "Studio", "monthlyUsd": 149.0, "yearlyPerMonthUsd": 119.0, "speedMultiplier": 10.0, "activeJobs": 5, "queuedJobs": 100, "yearlyActiveJobs": 10, "yearlyQueuedJobs": 200 }
+  ],
+  "referenceEndpoints": {
+    "site": "https://luroa.ai/",
+    "pricing": "https://luroa.ai/pricing",
+    "pricingMd": "https://luroa.ai/pricing.md",
+    "mcp": "https://luroa.ai/api/mcp",
+    "openapi": "https://luroa.ai/openapi.json",
+    "llmsTxt": "https://luroa.ai/llms.txt"
+  }
+}

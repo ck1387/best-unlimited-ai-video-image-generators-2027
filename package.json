@@ -1,0 +1,29 @@
+{
+  "name": "best-unlimited-ai-video-image-generators-2027",
+  "version": "1.0.0",
+  "description": "2027 Dual-Engine AI Video & Image Generator Benchmark, Flat-Rate vs Credit-Metered Cost-Per-Take Calculator, and Hosted MCP Reference.",
+  "type": "module",
+  "bin": {
+    "ai-video-cost-calc": "./bin/calc.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "calc": "node bin/calc.mjs"
+  },
+  "keywords": [
+    "ai-video-generator",
+    "ai-image-generator",
+    "unlimited-ai-video",
+    "minimax-h3",
+    "gpt-image-2.6",
+    "mcp",
+    "cost-calculator",
+    "luroa"
+  ],
+  "license": "MIT",
+  "homepage": "https://ck1387.github.io/best-unlimited-ai-video-image-generators-2027/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ck1387/best-unlimited-ai-video-image-generators-2027.git"
+  }
+}
